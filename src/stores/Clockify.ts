@@ -93,7 +93,7 @@ export const useClockifyStore = defineStore('clockify', () => {
 			headers: { ...authHeaders() },
 			params: {
 				path: { workspaceId: user.value?.defaultWorkspace! },
-				query: { archived: false, hydrated: true }
+				query: { archived: false, hydrated: true, "page-size": 500 }
 			},
 		})
 		if (data) {
